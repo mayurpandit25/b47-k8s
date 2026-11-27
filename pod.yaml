@@ -1,0 +1,14 @@
+##DECLRATIVE WAY##
+apiVersion: v1
+kind: Pod 
+metadata: 
+  name: mypod
+spec: 
+  containers:
+    - name: nginx-container
+      image: nginx
+      ports:
+        - containerPort: 80
+
+##IMPERATIVE WAY##
+#kubectl run mypod --image=nginx --port=80 

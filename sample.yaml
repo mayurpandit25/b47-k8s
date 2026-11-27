@@ -1,0 +1,18 @@
+school:
+  classes:
+    - student-1:
+        name: mayur pandit
+        roll-no: 1
+        age: 15
+    - student-2:
+        name: rohit
+        roll-no: 2
+        age: 20
+
+o spaces: root level
+2 spaces: child of school
+4 spaces: first list item 
+8 spaces: propeties of student-1
+
+
+
