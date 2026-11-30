@@ -12,3 +12,5 @@ spec:
 
 ##IMPERATIVE WAY##
 #kubectl run mypod --image=nginx --port=80 
+
+
