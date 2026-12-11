@@ -7,7 +7,7 @@ metadata:
 spec:
   ingressClassName: nginx
   rules:
-    - host: paste-lb-dns-here
+    - host: ac11c9b41157b44e4aa38cef893f66cd-37c30b21a3b09818.elb.us-east-2.amazonaws.com
       http:
         paths:
           - path: /
